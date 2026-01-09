@@ -1,0 +1,39 @@
+    1  git init
+    2  git add image
+    3  cd /c/Users/ICH/Desktop/git_intro
+    4  git init
+    5  ls
+    6  git add .
+    7  git commit -m "Added photo"
+    8  git config --global user.email "ichmarchuk@gmail.com"
+    9  git config --global user.name "ICH-Aleksandr"
+   10  git commit -m "Added photo"
+   11  git branch -M main
+   12  git branch -M main
+   13  git push -u origin main
+   14  git remote add origin git@github.com:ICH-Aleksandr/git_intro.git
+   15  git push -u origin main
+   16  #!/bin/bash
+   17  FILE_LIST=$(ls -p /opt/190925-wdm/ | grep -v /)
+   18  for FILE in $FILE_LIST; do  if [[ "$FILE" == *.sh ]]; then  chmod +x "/opt/190925-wdm/$FILE";  echo "Добавлены права на исполнение для файла: $FILE";  fi; done
+   19  echo "Права на исполнение успешно добавлены!"
+   20  cd ~/Desktop
+   21  git clone https://github.com/ICH-Aleksandr/LinuxGit-hw12.git
+   22  cd LinuxGit-hw12
+   23  git checkout -b feature
+   24  git branch
+   25  echo "## Новый раздел" >> README.md
+   26  echo "Это изменения в ветке feature" >> README.md
+   27  echo "*.log" >> .gitignore
+   28  echo "temp/" >> .gitignore
+   29  git status
+   30  git add README.md .gitignore
+   31  git commit -m "Добавлены изменения в README и gitignore"
+   32  git commit --amend -m "Добавлены изменения в README и gitignore ammend"
+   33  git log --oneline -1
+   34  git push origin feature
+   35  git checkout -b main
+   36  git branch
+   37  git merge feature
+   38  git push origin main
+   39  history > git_commands_history.txt
